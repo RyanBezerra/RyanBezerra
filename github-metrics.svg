@@ -2055,6 +2055,11 @@
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
+                            <g transform="translate(-5.1, 9)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
                         </g>
                     </g>
                 </svg>
@@ -2098,7 +2103,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M2.75 1.5a.25.25 0 00-.25.25v12.5c0 .138.112.25.25.25h10.5a.25.25 0 00.25-.25V4.664a.25.25 0 00-.073-.177l-2.914-2.914a.25.25 0 00-.177-.073H2.75zM1 1.75C1 .784 1.784 0 2.75 0h7.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0113.25 16H2.75A1.75 1.75 0 011 14.25V1.75zm7 1.5a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0V7h-1.5a.75.75 0 010-1.5h1.5V4A.75.75 0 018 3.25zm-3 8a.75.75 0 01.75-.75h4.5a.75.75 0 010 1.5h-4.5a.75.75 0 01-.75-.75z"/>
                                     </svg>
-                                    12.3m added, 3.14m removed
+                                    7.92m added, 1.72m removed
                                 </div>
                             </section>
                             <section>
@@ -2144,12 +2149,6 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
-                            <span class="diff-handle">RyanBezerra/SS_Digital</span>
-                        </div>
-                        <div class="field">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
                             <span class="diff-handle">RyanBezerra/Faculdade</span>
                         </div>
                         <div class="field">
@@ -2164,20 +2163,14 @@
                             </svg>
                             <span class="diff-handle">RyanBezerra/Nucleo</span>
                         </div>
+                        <div class="field">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <span class="diff-handle">RyanBezerra/MovimentoPyOpenCV</span>
+                        </div>
                     </section>
                     <section>
-                        <div class="field">
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box added"></div>
-                            <div class="diff-box deleted"></div>
-                            <div class="diff-box deleted"></div>
-                            <div class="diff-stats">
-                                <span class="added"> +4.44m</span>
-                                <span class="deleted"> -1.42m</span>
-                            </div>
-                            <span> </span>
-                        </div>
                         <div class="field">
                             <div class="diff-box added"></div>
                             <div class="diff-box added"></div>
@@ -2214,6 +2207,18 @@
                             </div>
                             <span> </span>
                         </div>
+                        <div class="field">
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box added"></div>
+                            <div class="diff-box deleted"></div>
+                            <div class="diff-stats">
+                                <span class="added">  +881k</span>
+                                <span class="deleted">   -176</span>
+                            </div>
+                            <span> </span>
+                        </div>
                     </section>
                 </div>
             </section>
@@ -2232,14 +2237,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="215.01341362380145" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="215.01341362380145" y="0" width="69.61185725231407" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="284.6252708761155" y="0" width="62.00578489390578" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="346.63105577002125" y="0" width="54.69067990702639" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="401.3217356770476" y="0" width="29.994565131559913" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="431.31630080860754" y="0" width="16.558404054774915" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="447.8747048633825" y="0" width="8.743501629757056" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="456.6182064931395" y="0" width="3.381793506860428" height="8" fill="#fedf5b"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="214.95335362956595" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="214.95335362956595" y="0" width="69.6897024989742" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="284.64305612854014" y="0" width="62.01759162499419" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="346.66064775353436" y="0" width="54.675403083759456" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="401.3360508372938" y="0" width="29.986186708193035" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="431.3222375454868" y="0" width="16.55585429335799" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="447.8780918388448" y="0" width="8.741059295352747" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="456.6191511341976" y="0" width="3.3808488658024376" height="8" fill="#fedf5b"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -2251,7 +2256,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>46.74%</div>
+                                <div>46.73%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2297,7 +2302,7 @@
                                 PHP
                             </div>
                             <small>
-                                <div>15.13%</div>
+                                <div>15.15%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2330,7 +2335,7 @@
                                 Cython
                             </div>
                             <small>
-                                <div>0.74%</div>
+                                <div>0.73%</div>
                             </small>
                         </div>
                     </section>
@@ -2594,7 +2599,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 9 Dec 2026, 05:58:34 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 9 Dec 2026, 23:06:06 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
