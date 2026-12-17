@@ -2237,14 +2237,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="214.76434952757987" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="214.76434952757987" y="0" width="69.97157179623585" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="284.7359213238157" y="0" width="62.01067520948227" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="346.746596533298" y="0" width="54.62732811639523" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="401.3739246496932" y="0" width="29.959820465494" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="431.3337451151872" y="0" width="16.555005270396556" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="447.88875038558376" y="0" width="8.733373460102312" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="456.622123845686" y="0" width="3.377876154313913" height="8" fill="#fedf5b"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="214.71132091132108" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="214.71132091132108" y="0" width="70.04727196401922" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="284.7585928753403" y="0" width="62.00997723682164" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="346.7685701121619" y="0" width="54.613839790114355" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="401.38240990227627" y="0" width="29.952422925696812" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="431.33483282797306" y="0" width="16.556908011145588" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="447.89174083911865" y="0" width="8.731217056067473" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="456.6229578951861" y="0" width="3.3770421048138397" height="8" fill="#fedf5b"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -2256,7 +2256,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>46.69%</div>
+                                <div>46.68%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2302,7 +2302,7 @@
                                 PHP
                             </div>
                             <small>
-                                <div>15.21%</div>
+                                <div>15.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2313,7 +2313,7 @@
                                 HTML
                             </div>
                             <small>
-                                <div>11.88%</div>
+                                <div>11.87%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2599,7 +2599,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 17 Dec 2026, 09:13:28 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 17 Dec 2026, 18:42:00 (timezone America/Sao_Paulo) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
